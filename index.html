@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Plaid needs a public URL. Keep it reachable by direct link but out of search results. -->
+  <meta name="robots" content="noindex">
+  <!-- Keep the referring page URL private when someone follows a footer link. -->
+  <meta name="referrer" content="no-referrer">
+  <title>Clerk · Personal accounting</title>
+  <style>
+    body {
+      margin: 0;
+      background: #faf9f5;
+      color: #343d39;
+      font: 1.0625rem/1.65 system-ui, sans-serif;
+    }
+    main {
+      max-width: 35rem;
+      margin: auto;
+      padding: clamp(3rem, 12vh, 8rem) 1.5rem 3rem;
+    }
+    header {
+      padding-bottom: 2rem;
+      border-bottom: 1px solid #d5dad2;
+    }
+    h1 {
+      display: flex;
+      gap: 0.27em;
+      align-items: center;
+      margin: 0;
+      color: #173f34;
+      font: normal 3.75rem/1 Georgia, serif;
+      letter-spacing: -0.055em;
+    }
+    svg {
+      width: 0.88em;
+      height: 0.88em;
+      border-radius: 23%;
+      background: #173f34;
+      fill: #faf9f5;
+    }
+    header p { margin-top: 1rem; font-size: 1.25rem; line-height: 1.4; }
+    h2 { margin: 1.8rem 0 0; font-size: 1.0625rem; color: #173f34; }
+    p { margin: 0.4rem 0 0; }
+    footer {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem 1.5rem;
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid #d5dad2;
+      font-size: 0.875rem;
+    }
+    a { color: #276352; text-underline-offset: 0.22em; }
+    a:hover { color: #102b24; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>
+        <!-- Inline version of the Clerk monogram keeps this page self-contained. -->
+        <svg viewBox="-120 -120 1264 1264" aria-hidden="true">
+          <path d="M590 506 Q612 493 620 485 C657 447 679 345 672 263 C666 180 635 122 581 123 C486 123 332 324 294 526 C253 741 307 877 454 877 Q576 877 665 756 Q682 722 694 705 C709 679 754 686 737 727 C696 838 568 928 437 925 C228 921 181 708 245 463 C301 254 460 66 594 70 C693 72 732 176 727 284 C724 388 679 532 622 532 Q598 532 590 506Z"/>
+        </svg>
+        Clerk
+      </h1>
+      <p>A command-line tool for personal accounting.</p>
+    </header>
+
+    <h2>How it works</h2>
+    <p>Clerk connects to financial institutions through Plaid. It syncs bank
+      transactions to a local SQLite database and keeps a history of changes.
+      You can export transactions as JSON.</p>
+    <p>Support for investment accounts is planned.</p>
+
+    <h2>Availability</h2>
+    <p>Clerk is a private project. There’s no public sign-up.</p>
+
+    <footer>
+      <!-- These describe the bank connection and the website host respectively. -->
+      <a href="https://plaid.com/legal/#end-user-privacy-policy">Plaid’s privacy policy</a>
+      <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages data collection</a>
+    </footer>
+  </main>
+</body>
+</html>
